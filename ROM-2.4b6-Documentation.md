@@ -10,3 +10,4 @@ Additionally, a copy of the source is available [in this repository.](https://gi
 
 # Pages
 - [[Logging In & Character Creation]]
+- [[Server Ticks]]
