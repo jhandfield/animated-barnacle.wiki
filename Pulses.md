@@ -1,21 +1,21 @@
 # Scheduling
-Server Ticks are broken down by tick type, and occur at different intervals:
-* _Pulses_ are the base unit of measurement for ticks - by default a _pulse_ occurs every 1/4 of a second (`merc.h` line 137). Every pulse the update schedule is checked.
-* _Area Pulses_ occur every 120 seconds
-* _Music Pulses_ occur every 6 seconds
-* _Mob Pulses_ occur every 4 seconds
-* _Violence Pulses_ occur every 3 seconds
-* _Point Pulses_ (aka _Ticks_) occur every 60 seconds
+Pulses are broken down by tick type, and occur at different intervals:
+* _Pulses_ are the base unit of measurement for ticks - by default a _pulse_ occurs every 1/4 of a second ([`merc.h:137`](https://github.com/jhandfield/animated-barnacle/blob/master/ROMSharp/ROM2.4b4/src/merc.h#L137)). Every pulse the update schedule is checked.
+* _Violence Pulses_ occur every 3 seconds ([`merc.h:138`](https://github.com/jhandfield/animated-barnacle/blob/master/ROMSharp/ROM2.4b4/src/merc.h#L138))
+* _Mob Pulses_ occur every 4 seconds ([`merc.h:139`](https://github.com/jhandfield/animated-barnacle/blob/master/ROMSharp/ROM2.4b4/src/merc.h#L139))
+* _Music Pulses_ occur every 6 seconds ([`merc.h:140`](https://github.com/jhandfield/animated-barnacle/blob/master/ROMSharp/ROM2.4b4/src/merc.h#L140))
+* _Area Pulses_ occur every 120 seconds ([`merc.h:142`](https://github.com/jhandfield/animated-barnacle/blob/master/ROMSharp/ROM2.4b4/src/merc.h#L142))
+* _Point Pulses_ (aka _Ticks_) occur every 60 seconds ([`merc.h:141`](https://github.com/jhandfield/animated-barnacle/blob/master/ROMSharp/ROM2.4b4/src/merc.h#L141))
 
 Note that _Point Pulses_ and _Area Pulses_ have commented-out code that would randomize their duration to a range of 0.5x - 1.5x their stated values above.
 
-# Call Stack of a _Point Pulse_/_Tick_
-1. The mechanics for calling a server tick are:
+# Call Stack of a _Point Pulse_
+1. The mechanics for calling a point pulse are:
 1. The `main()` method of `comm.c` calls the main game loop method of `comm.c` as the final step of server startup (either `game_loop_unix()` for unix or windows or `game_loop_mac_msdos()` for Macintosh or MS-DOS
-1. The game loop method calls the `update_handler()` of `update.c`. This method checks whether a tick is due to take place (by default, a tick occurs every 60 seconds as defined in `merc.h` lines 137-142 - commented-out code randomizes the delay to anywhere from 30 to 90 seconds). If a tick is due...
+1. The game loop method calls the `update_handler()` of `update.c`. This method checks whether a tick is due to take place (by default, a tick occurs every 60 seconds as defined in [`merc.h:137-142`](https://github.com/jhandfield/animated-barnacle/blob/master/ROMSharp/ROM2.4b4/src/merc.h#L137-L142) - commented-out code randomizes the delay to anywhere from 30 to 90 seconds). If a tick is due...
 1. The `char_update()` method of `update.c` is called and the tick is performed.
 
-# Mechanics of a _Point Pulse_/_Tick_
+# Mechanics of a _Point Pulse_
 1. The variable `save_number` is incremented, reset to 0 when it would hit 30.
 1. Characters (PCs and NPCs alike) are iterated over:
     1. If the character has been idle(?) for greater than 30 ticks, the character is automatically disconnected.
