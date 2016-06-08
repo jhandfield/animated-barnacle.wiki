@@ -5,3 +5,6 @@ Screenshot of Character Creation
 
 Screenshot of Character Customization
 ![](https://github.com/jhandfield/animated-barnacle/blob/master/wiki/images/character-customization.png)
+
+Screenshot of Character Login
+![](![](https://github.com/jhandfield/animated-barnacle/blob/master/wiki/images/character-customization.png)
