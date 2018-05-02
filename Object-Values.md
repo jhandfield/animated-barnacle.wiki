@@ -3,9 +3,32 @@ Every object contains an array of five `int` values (in the original source, in 
 
 # Contents
 
+| [Container](#container) | [Trash](#trash) | |
 | [Furniture](#furniture) | [Clothing](#clothing) | [Potions](#potions) |
 
 # Value Usage
+## Container
+Objects that hold other objects... Hey dawg.
+
+| Index | Usage |
+| ----- | ----- |
+| 0 | Capacity |
+| 1 | Container flags - see `ROMSharp.Enums.ContainerFlag` |
+| 2 | Unused |
+| 3 | Maximum weight |
+| 4 | Weight multiplier - containers can increase or decrease their contents' weight |
+
+## Trash
+Not a whole lot of metadata needed to describe trash...
+
+| Index | Usage |
+| ----- | ----- |
+| 0 | Unused |
+| 1 | Unused |
+| 2 | Unused |
+| 3 | Unused |
+| 4 | Unused |
+
 ## Furniture
 
 | Index | Usage |
