@@ -3,10 +3,22 @@ Every object contains an array of five `int` values (in the original source, in 
 
 # Contents
 
-| [Container](#container) | [Trash](#trash) | |
-| [Furniture](#furniture) | [Clothing](#clothing) | [Potions](#potions) |
+<table>
+<tr><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
+<tr><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
+</table>
 
 # Value Usage
+## Drink Container
+Containers that hold liquids, for drinking. The amount removed from `[1]` when the player drinks from the object is an attribute of the liquid it contains, the fifth (last) value of the Affects. For example, water subtracts `16` from the current capacity for each drink.
+
+| Index | Usage |
+| 0 | Maximum capacity |
+| 1 | Current capacity |
+| 2 | Liquid contents |
+| 3 | Unused |
+| 4 | Unused |
+
 ## Container
 Objects that hold other objects... Hey dawg.
 
