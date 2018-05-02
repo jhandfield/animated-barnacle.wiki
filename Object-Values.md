@@ -13,6 +13,7 @@ Every object contains an array of five `int` values (in the original source, in 
 Containers that hold liquids, for drinking. The amount removed from `[1]` when the player drinks from the object is an attribute of the liquid it contains, the fifth (last) value of the Affects. For example, water subtracts `16` from the current capacity for each drink.
 
 | Index | Usage |
+| ----- | ----- |
 | 0 | Maximum capacity |
 | 1 | Current capacity |
 | 2 | Liquid contents |
