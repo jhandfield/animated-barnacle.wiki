@@ -4,11 +4,22 @@ Every object contains an array of five `int` values (in the original source, in 
 # Contents
 
 <table>
-<tr><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
-<tr><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
+<tr><td>&nbsp;</td><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
+<tr><td><a href="#keys">Keys</a></td><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
 </table>
 
 # Value Usage
+## Key
+Keys, that unlock things. A few keys in the stock area files have values in the first position, but the code doesn't seem to make use of them anywhere; probably a leftover from one of the earlier systems.
+
+| Index | Usage |
+| ----- | ----- |
+| 0 | Unused |
+| 1 | Unused |
+| 2 | Unused |
+| 3 | Unused |
+| 4 | Unused |
+
 ## Drink Container
 Containers that hold liquids, for drinking. The amount removed from `[1]` when the player drinks from the object is an attribute of the liquid it contains, the fifth (last) value of the Affects. For example, water subtracts `16` from the current capacity for each drink.
 
