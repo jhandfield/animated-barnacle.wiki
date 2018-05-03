@@ -5,17 +5,28 @@ Every object contains an array of five `int` values (in the original source, in 
 
 <table>
 <tr><td><a href="#npc-corpse">NPC Corpse</a></td><td><a href="#money">Money</a></td><td><a href="#food">Food</a></td><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
-<tr><td><a href="#boat">Boat</a></td><a href="#keys">Keys</a></td><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
+<tr><td><a href="#pc-corpse">PC Corpse</a></td><td><a href="#boat">Boat</a></td><td><a href="#keys">Keys</a></td><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
 </table>
 
 # Value Usage
+## PC Corpse
+Corpse of a PC. Might have stuff in it, and interestingly it can be closed...
+
+| Index | Usage |
+| ----- | ----- |
+| 0 | Unused |
+| 1 | Container flags |
+| 2 | Unused |
+| 3 | Used? VNUM #11 (the only PC_CORPSE in the stock areas) has a 1 in here, but I can't find a reference in the source |
+| 4 | Unused |
+
 ## NPC Corpse
 Corpse of an NPC. Might have stuff in it. Doesn't have metadata though.
 
 | Index | Usage |
 | ----- | ----- |
 | 0 | Unused |
-| 1 | Unused |
+| 1 | Container flags |
 | 2 | Unused |
 | 3 | Unused |
 | 4 | Unused |
