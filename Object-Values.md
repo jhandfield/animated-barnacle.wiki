@@ -4,11 +4,33 @@ Every object contains an array of five `int` values (in the original source, in 
 # Contents
 
 <table>
-<tr><td><a href="#money">Money</a></td><td><a href="#food">Food</a></td><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
-<tr><td><td>&nbsp;</td><a href="#keys">Keys</a></td><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
+<tr><td><a href="#npc-corpse">NPC Corpse</a></td><td><a href="#money">Money</a></td><td><a href="#food">Food</a></td><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
+<tr><td><a href="#boat">Boat</a></td><a href="#keys">Keys</a></td><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
 </table>
 
 # Value Usage
+## NPC Corpse
+Corpse of an NPC. Might have stuff in it. Doesn't have metadata though.
+
+| Index | Usage |
+| ----- | ----- |
+| 0 | Unused |
+| 1 | Unused |
+| 2 | Unused |
+| 3 | Unused |
+| 4 | Unused |
+
+## Boat
+It's a boat, it floats. Not much more to describe than that.
+
+| Index | Usage |
+| ----- | ----- |
+| 0 | Unused |
+| 1 | Unused |
+| 2 | Unused |
+| 3 | Unused |
+| 4 | Unused |
+
 ## Money
 Money money money money... Money!
 
