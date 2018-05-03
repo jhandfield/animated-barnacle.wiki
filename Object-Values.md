@@ -4,11 +4,33 @@ Every object contains an array of five `int` values (in the original source, in 
 # Contents
 
 <table>
-<tr><td>&nbsp;</td><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
-<tr><td><a href="#keys">Keys</a></td><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
+<tr><td><a href="#money">Money</a></td><td><a href="#food">Food</a></td><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
+<tr><td><td>&nbsp;</td><a href="#keys">Keys</a></td><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
 </table>
 
 # Value Usage
+## Money
+Money money money money... Money!
+
+| Index | Usage |
+| ----- | ----- |
+| 0 | Amount of silver |
+| 1 | Amount of gold |
+| 2 | Unused |
+| 3 | Unused |
+| 4 | Unused |
+
+## Food
+Food, that satisfies players' hunger. Also optionally poisoned.
+
+| Index | Usage |
+| ----- | ----- |
+| 0 | Fullness impact |
+| 1 | Hunger impact |
+| 2 | Poisoned? (!= 0 for true) |
+| 3 | Unused |
+| 4 | Unused |
+
 ## Key
 Keys, that unlock things. A few keys in the stock area files have values in the first position, but the code doesn't seem to make use of them anywhere; probably a leftover from one of the earlier systems.
 
