@@ -4,11 +4,21 @@ Every object contains an array of five `int` values (in the original source, in 
 # Contents
 
 <table>
-<tr><td><a href="#pills">Pills</a></td><td><a href="#npc-corpse">NPC Corpse</a></td><td><a href="#money">Money</a></td><td><a href="#food">Food</a></td><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
+<tr><td><a href="#maps">Maps</a></td><td><a href="#pills">Pills</a></td><td><a href="#npc-corpse">NPC Corpse</a></td><td><a href="#money">Money</a></td><td><a href="#food">Food</a></td><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
 <tr><td><a href="#protect">Protect</a></td><td><a href="#pc-corpse">PC Corpse</a></td><td><a href="#boat">Boat</a></td><td><a href="#keys">Keys</a></td><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
 </table>
 
 # Value Usage
+## Maps
+Maps are... maps of areas. Presumably they contain an ASCII map of an area, but nothing says they need to.
+
+| Index | Usage |
+| 0 | Unknown - most of the maps in the stock areas have a 1 in this position. The only reference I can find to `values[0]` in the context of a map is a portion of a condition inside of `fwrite_obj()` that "castrates storage containers" and aborts the method early. |
+| 1 | Unused |
+| 2 | Unused |
+| 3 | Unused |
+| 4 | Unused |
+
 ## Protect
 This item type (`ITEM_PROTECT`) is defined in `merc.h` in the original source, but the only reference to it is in defining the `item_table` in `const.c`, so it's entirely unused. As such, I've removed it from ROMSharp.
 
