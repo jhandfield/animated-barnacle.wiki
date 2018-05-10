@@ -4,11 +4,33 @@ Every object contains an array of five `int` values (in the original source, in 
 # Contents
 
 <table>
-<tr><td><a href="#npc-corpse">NPC Corpse</a></td><td><a href="#money">Money</a></td><td><a href="#food">Food</a></td><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
+<tr><td><a href="#pills">Pills</a></td><td><a href="#npc-corpse">NPC Corpse</a></td><td><a href="#money">Money</a></td><td><a href="#food">Food</a></td><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
 <tr><td><a href="#pc-corpse">PC Corpse</a></td><td><a href="#boat">Boat</a></td><td><a href="#keys">Keys</a></td><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
 </table>
 
 # Value Usage
+## Pills
+Pills that contain 0...4 spells
+
+| Index | Usage |
+| ----- | ----- |
+| 0 | Level of the spells in the pill |
+| 1 | Spell #1 |
+| 2 | Spell #2 |
+| 3 | Spell #3 |
+| 4 | Spell #4 |
+
+## Fountain
+A fountain of some liquid that can be drunk (drank?) from.
+
+| Index | Usage |
+| ----- | ----- |
+| 0 | Capacity - Not really used, although the original code would decrement this value in fountains as other containers, the values `[0]` and `[1]` are never checked to decide whether you can drink. |
+| 1 | Fill level - Not relevant, never checked |
+| 2 | Liquid contents |
+| 3 | Poison flag (!= 0 for true)
+| 4 | Unused |
+
 ## PC Corpse
 Corpse of a PC. Might have stuff in it, and interestingly it can be closed...
 
@@ -80,8 +102,8 @@ Containers that hold liquids, for drinking. The amount removed from `[1]` when t
 
 | Index | Usage |
 | ----- | ----- |
-| 0 | Maximum capacity |
-| 1 | Current capacity |
+| 0 | Capacity |
+| 1 | Fill level |
 | 2 | Liquid contents |
 | 3 | Unused |
 | 4 | Unused |
