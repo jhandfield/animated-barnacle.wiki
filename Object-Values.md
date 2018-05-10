@@ -5,10 +5,13 @@ Every object contains an array of five `int` values (in the original source, in 
 
 <table>
 <tr><td><a href="#pills">Pills</a></td><td><a href="#npc-corpse">NPC Corpse</a></td><td><a href="#money">Money</a></td><td><a href="#food">Food</a></td><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
-<tr><td><a href="#pc-corpse">PC Corpse</a></td><td><a href="#boat">Boat</a></td><td><a href="#keys">Keys</a></td><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
+<tr><td><a href="#protect">Protect</a></td><td><a href="#pc-corpse">PC Corpse</a></td><td><a href="#boat">Boat</a></td><td><a href="#keys">Keys</a></td><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
 </table>
 
 # Value Usage
+## Protect
+This item type (`ITEM_PROTECT`) is defined in `merc.h` in the original source, but the only reference to it is in defining the `item_table` in `const.c`, so it's entirely unused. As such, I've removed it from ROMSharp.
+
 ## Pills
 Pills that contain 0...4 spells
 
