@@ -5,14 +5,28 @@ Every object contains an array of five `int` values (in the original source, in 
 
 <table>
 <tr><td><a href="#maps">Maps</a></td><td><a href="#pills">Pills</a></td><td><a href="#npc-corpse">NPC Corpse</a></td><td><a href="#money">Money</a></td><td><a href="#food">Food</a></td><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
-<tr><td><a href="#protect">Protect</a></td><td><a href="#pc-corpse">PC Corpse</a></td><td><a href="#boat">Boat</a></td><td><a href="#keys">Keys</a></td><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
+<tr><td><a href="#portals">Portals</a></td><td><a href="#protect">Protect</a></td><td><a href="#pc-corpse">PC Corpse</a></td><td><a href="#boat">Boat</a></td><td><a href="#keys">Keys</a></td><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
 </table>
 
 # Value Usage
+## Portals
+Portals allow for travel from one room to another via objects rather than via room exits; these typically are created as part of spells or the like; there's only one portal object in the stock area files and it's just a prototype.
+
+The majority of portal behavior is defined in the function `do_enter()` in `act_enter.c` in the original source.
+
+| Index | Usage |
+| ----- | ----- |
+| 0 | Charges remaining - portals can have a finite number of uses before they fade out of existence, this tracks that. When entering a portal, if its charges are `> 0` the value is reduced by `1`; if the value drops to `0` in the process, it's then set to `-1` and, later in the function, destroyed. |
+| 1 | Exit flags - See `ROMSharp.Enums.ExitFlag` |
+| 2 | Gate flags - See `ROMSharp.Enums.GateFlag` |
+| 3 | Destination room VNUM - if not a valid room enum, the player will not be able to enter |
+| 4 | Key VNUM - VNUM of the object acting as the key, for lockable portals |
+
 ## Maps
 Maps are... maps of areas. Presumably they contain an ASCII map of an area, but nothing says they need to.
 
 | Index | Usage |
+| ----- | ----- |
 | 0 | Unknown - most of the maps in the stock areas have a 1 in this position. The only reference I can find to `values[0]` in the context of a map is a portion of a condition inside of `fwrite_obj()` that "castrates storage containers" and aborts the method early. |
 | 1 | Unused |
 | 2 | Unused |
