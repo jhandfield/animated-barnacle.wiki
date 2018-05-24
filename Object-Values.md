@@ -4,11 +4,22 @@ Every object contains an array of five `int` values (in the original source, in 
 # Contents
 
 <table>
-<tr><td><a href="#maps">Maps</a></td><td><a href="#pills">Pills</a></td><td><a href="#npc-corpse">NPC Corpse</a></td><td><a href="#money">Money</a></td><td><a href="#food">Food</a></td><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
+<tr><td><a href="#warpstones">Warp Stones</a></td><td><a href="#maps">Maps</a></td><td><a href="#pills">Pills</a></td><td><a href="#npc-corpse">NPC Corpse</a></td><td><a href="#money">Money</a></td><td><a href="#food">Food</a></td><td><a href="#drink-container">Drink Container</a></td><td><a href="#container">Container</a></td><td><a href="#trash">Trash</a></td></tr>
 <tr><td><a href="#portals">Portals</a></td><td><a href="#protect">Protect</a></td><td><a href="#pc-corpse">PC Corpse</a></td><td><a href="#boat">Boat</a></td><td><a href="#keys">Keys</a></td><td><a href="#furniture">Furniture</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#potions">Potions</a></td></tr>
 </table>
 
 # Value Usage
+## Warp Stones
+Warp Stones are required components for the `portal` and `nexus` spells. Though some warp stones in the stock area files have a value in the first position, it doesn't appear they're used for anything.
+
+| Index | Usage |
+| ----- | ----- |
+| 0 | Unused |
+| 1 | Unused |
+| 2 | Unused |
+| 3 | Unused |
+| 4 | Unused |
+
 ## Portals
 Portals allow for travel from one room to another via objects rather than via room exits; these typically are created as part of spells or the like; there's only one portal object in the stock area files and it's just a prototype.
 
