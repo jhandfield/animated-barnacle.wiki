@@ -5,7 +5,7 @@ Every object contains an array of five `int` values (in the original source, in 
 
 <table><tr><td><a href="#boat">Boat</a></td><td><a href="#clothing">Clothing</a></td><td><a href="#container">Container</a></td><td><a href="#drink-container">Drink Container</a></td><td><a href="#food">Food</a></td><td><a href="#furniture">Furniture</a></td><td><a href="#gems">Gems</a></td></tr>
 <tr><td><a href="#jewelry">Jewelry</a></td><td><a href="#jukeboxes">Jukeboxes</a></td><td><a href="#keys">Keys</a></td><td><a href="#maps">Maps</a></td><td><a href="#money">Money</a></td><td><a href="#npc-corpse">NPC Corpse</a></td><td><a href="#pc-corpse">PC Corpse</a></td></tr>
-<tr><<td><a href="#pills">Pills</a></td><td><a href="#portals">Portals</a></td>td><a href="#potions">Potions</a></td><td><a href="#protect">Protect</a></td><td><a href="#trash">Trash</a></td><td colspan="2"><a href="#warpstones">Warp Stones</a></td></tr></table>
+<tr><td><a href="#pills">Pills</a></td><td><a href="#portals">Portals</a></td><td><a href="#potions">Potions</a></td><td><a href="#protect">Protect</a></td><td><a href="#trash">Trash</a></td><td colspan="2"><a href="#warpstones">Warp Stones</a></td></tr></table>
 
 # Value Usage
 ## Boat
